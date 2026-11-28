@@ -13,7 +13,7 @@ For example, if a cart with the directions L,U found the directions U,R, the car
 This process repeats until the supervisor calls a cart and it has reached the end. The supervisor then prints out the instructions on that cart as the solution to the maze.
 
 --What I Learned--
-- I learned about basic search algorithms
-- I learned about discovering efficient solutions to unique problems
+- I learned about basic search algorithms.
+- I learned about discovering efficient solutions to unique problems.
 
 Tutorial Credit: Tech With Tim - https://www.youtube.com/watch?v=hettiSrJjM4&t=1s
