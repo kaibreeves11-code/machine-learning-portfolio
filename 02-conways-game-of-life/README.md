@@ -1,4 +1,4 @@
-**Conway's Game of Life simulation**
+**Conway's Game of Life Simulation**
 
 --Overview--
 
