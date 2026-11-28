@@ -1,9 +1,11 @@
 **Breadth First Search Maze Solver**
 
 --Overview--
+
 Breadth First Search algorithm that finds the fastest path from a starting point to the exit in a maze.
 
 --How It Works--
+
 The queue acts like a line of go-carts, where the function findend() acts like a supervisor that organizes the queue.
 From the starting position, the function checks which directions are available. The function then gives each direction to a go-cart which gets in line.
 Once a go-cart reaches the start of the line, it follows the directions it was given, then receives a call from the supervisor of the queue asking what directions it has found. The supervisor then clones the directions from that cart, and adds the new directions found on the end.
