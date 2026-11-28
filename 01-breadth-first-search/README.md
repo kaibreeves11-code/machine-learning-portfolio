@@ -12,7 +12,7 @@ Once a go-cart reaches the start of the line, it follows the directions it was g
 For example, if a cart with the directions L,U found the directions U,R, the carts L,U,U and L,U,R would be added to the back of the line.
 This process repeats until the supervisor calls a cart and it has reached the end. The supervisor then prints out the instructions on that cart as the solution to the maze.
 
---What I learned--
+--What I Learned--
 - I learned about basic search algorithms
 - I learned about discovering efficient solutions to unique problems
 
