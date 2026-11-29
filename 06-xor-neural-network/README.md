@@ -4,14 +4,10 @@
 
 A two-layer neural network that takes two inputs that act like features, (0,1) and outputs 0 or 1.
 
-XOR Truth Table
-
-0,0 -> 0
-
-0,1 -> 1
-
-1,0 -> 1
-
+XOR Truth Table  
+0,0 -> 0  
+0,1 -> 1  
+1,0 -> 1  
 1,1 -> 0
 
 The reason this cannot be solved with a single perceptron is because these grid points cannot be separated by a clean decision boundary.
