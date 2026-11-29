@@ -20,4 +20,4 @@ The model learns to do this by calculating the error with the starting weights j
 --What I Learned--
 
 - I learned about the chain rule of calculus, backpropagation, how neural networks are interconnected, and how they separate non-linearly separable datasets.
-- I learned why perceptrons fail at complicated tasks
+- I learned why perceptrons fail at complicated tasks.
